@@ -7,9 +7,10 @@ visitors can use the "Show number" option in the Contact section of the site).
 ## Current Status
 
 After leaving ValGenesis in March 2026, Krishna took a career break to deepen
-agentic AI skills, building and deploying the five projects on this site.
-Krishna is now actively looking for AI Engineering roles — agentic systems,
-RAG, and applied LLM work.
+agentic AI skills, building and deploying the seven projects on this site.
+Krishna is based in Dubai, UAE, and is actively looking for AI Engineering
+roles in the UAE and India — agentic systems, RAG, and applied LLM work.
+Krishna is available to meet in person in Dubai.
 
 ## Profile
 
